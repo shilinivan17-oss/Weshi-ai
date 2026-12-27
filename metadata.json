@@ -1,0 +1,6 @@
+{
+  "name": "weshi ai",
+  "description": "ИИ-помощник для полезных советов по учебе, работе и поддержки мотивации.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
